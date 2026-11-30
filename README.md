@@ -17,5 +17,6 @@
 2. Run the application:
    ```bash
    python app.py
-   ```
+   ```📊 **[View Executive Project Presentation (PDF)](./SpectraGuard_Presentation.pdf)**
+
 3. Open `http://127.0.0.1:8080` in your browser and enter any website domain to audit.
